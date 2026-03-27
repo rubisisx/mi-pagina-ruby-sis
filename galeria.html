@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería - Delicias de Azúcar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff0f5;
+            text-align: center;
+        }
+
+        header {
+            background-color: #ffc0cb;
+            padding: 20px;
+            font-size: 28px;
+            font-weight: bold;
+            color: white;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background-color: #ffb6c1;
+            padding: 15px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ff69b4;
+            text-shadow: 0px 0px 5px white;
+        }
+
+        .contenedor {
+            padding: 30px;
+        }
+
+        h2 {
+            color: #ff69b4;
+            margin-bottom: 20px;
+        }
+
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .imagen {
+            width: 250px;
+            height: 250px;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .imagen img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s;
+        }
+
+        .imagen img:hover {
+            transform: scale(1.1);
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        Delicias de Azúcar 🍓
+    </header>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="galeria.html">Galeria</a>
+        <a href="calculos.html">Cálculos</a>
+    </nav>
+
+    <div class="contenedor">
+
+        <h2>🍰 Nuestra Galería</h2>
+
+        <div class="galeria">
+
+            <div class="imagen">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587" alt="Pastel">
+            </div>
+
+            <div class="imagen">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c" alt="Pastel chocolate">
+            </div>
+
+            <div class="imagen">
+                <img src="https://images.unsplash.com/photo-1527515545081-5db817172677?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Donas">
+            </div>
+
+            <div class="imagen">
+                <img src="https://images.unsplash.com/photo-1587241321921-91a834d6d191" alt="Cupcakes">
+            </div>
+
+            <div class="imagen">
+                <img src="https://images.unsplash.com/photo-1559622214-f8a9850965bb" alt="Fresas con chocolate">
+            </div>
+
+            <div class="imagen">
+                <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e" alt="Galletas">
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
